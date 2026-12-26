@@ -1,5 +1,4 @@
-# fibonacci
- //这是fibonacci数列
+# fibonacci //这是fibonacci数列
 #include <iostream>
 #include <vector>
 #include <cstdint>
@@ -7,7 +6,14 @@
 #include <string>
 using namespace std;
 
+
+
+
 static const uint64_t BASE = 1000000000000000000ULL; // 18 digits
+
+
+
+
 
 static void addInPlace(vector<uint64_t>& a, const vector<uint64_t>& b) {
     size_t n = b.size();
@@ -39,6 +45,8 @@ static void writeVec(const vector<uint64_t>& v, ostream& out) {
         out.write(buf, 18);
     }
 }
+
+
 
 int main() {
     // ========================== 
