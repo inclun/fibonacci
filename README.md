@@ -50,8 +50,8 @@ using namespace std;
 
     int main() {
         // ========================== 
-        int startYear = 1;//这是开始的年份 
-        int endYear = 100;//这是终止的年份 
+        int startYear = 1;//这是开始的
+        int endYear = 100;//这是终止的 
         string filename = "fibonacci.txt";//文件名可以改 ，数列会存到这里 
         // ============================
     
